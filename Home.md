@@ -4,8 +4,11 @@ Welcome to the WINGS_WORKFLOW_PROVENANCE_SCENARIOS wiki!
 1. Created a new Taxonomy_Hierarchy_Model for all the exports to be made in. This model is also going to be reused continuously as an input.
 2. The file in which the model is going to be written into is going to be having the **basic RDF/Turtle statements**. It cannot be given in as input empty. The **basic RDF/Turtle statements** are:
 ````@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .````
+
 ````@prefix owl:   <http://www.w3.org/2002/07/owl#> .````
+
 ````@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .````
+
 ````@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .````
 
 **## The major changes from the WINGS_PROVENANCE_EXPORT repository are:**
